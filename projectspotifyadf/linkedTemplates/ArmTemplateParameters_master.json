@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "projectspotifyadf"
+		},
+		"LS_adf_adlsg2_accountKey": {
+			"value": ""
+		},
+		"LS_adf_sqlDB_password": {
+			"value": ""
+		},
+		"LS_adf_adlsg2_properties_typeProperties_url": {
+			"value": "https://spotifysa.dfs.core.windows.net/"
+		},
+		"LS_adf_sqlDB_properties_typeProperties_server": {
+			"value": "spotifysqlserver.database.windows.net"
+		},
+		"LS_adf_sqlDB_properties_typeProperties_database": {
+			"value": "spotifysqldb"
+		},
+		"LS_adf_sqlDB_properties_typeProperties_userName": {
+			"value": "annugrahasekar"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
